@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" fill="#18453b"/>
+  <rect x="1.5" y="1.5" width="29" height="29" fill="none" stroke="#7dff9b" stroke-width="3"/>
+  <!-- "VS" drawn as pixel blocks so it stays sharp at 16px -->
+  <g fill="#ffd23f">
+    <!-- V -->
+    <rect x="5" y="8" width="2" height="8"/>
+    <rect x="11" y="8" width="2" height="8"/>
+    <rect x="7" y="16" width="2" height="4"/>
+    <rect x="9" y="16" width="2" height="4"/>
+    <rect x="8" y="20" width="2" height="4"/>
+    <!-- S -->
+    <rect x="17" y="8" width="10" height="2"/>
+    <rect x="17" y="10" width="2" height="5"/>
+    <rect x="17" y="15" width="10" height="2"/>
+    <rect x="25" y="17" width="2" height="5"/>
+    <rect x="17" y="22" width="10" height="2"/>
+  </g>
+</svg>

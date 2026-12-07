@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SCOUT Case Study | Viram Shah</title>
+    <meta name="description" content="Case study: how Viram Shah designed and built SCOUT, an AI resume screening tool that ranks up to 200 resumes against a job description in under a minute.">
+    <meta name="author" content="Viram Shah">
+    <meta name="theme-color" content="#18453b">
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/styles.css">
+    <!-- Runs before the page paints so the saved dark/light theme shows right away -->
+    <script src="../js/theme.js"></script>
+
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="SCOUT: AI Resume Screening | Viram Shah">
+    <meta property="og:description" content="How I designed and built an AI tool that ranks 200 resumes in under a minute.">
+    <meta property="og:image" content="https://viram-portfolio-26.netlify.app/images/scout-homepage.jpg">
+    <meta property="og:url" content="https://viram-portfolio-26.netlify.app/projects/scout.html">
+    <meta name="twitter:card" content="summary_large_image">
+  </head>
+  <body>
+    <a href="#main">Skip to main content</a>
+
+    <header id="home">
+      <a href="../index.html" aria-label="VS, Viram Shah, home">
+        <svg width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="logo-title">
+          <title id="logo-title">Viram Shah logo</title>
+          <rect x="2" y="2" width="60" height="60" fill="#18453b"/>
+          <text x="32" y="42" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle">VS</text>
+        </svg>
+      </a>
+      <p><strong>Viram Shah</strong><br><small>From fixing the tech to building it</small></p>
+
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="../index.html#intro">Home</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#projects">Projects</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!--
+        TEMPLATE NOTE: every element with class="todo" is a gap for Viram to
+        fill with his own process material. Delete the class="todo" element
+        once its content is in. Do not merge this page while any remain.
+      -->
+      <section id="intro" class="case-hero" aria-labelledby="intro-heading">
+        <p class="breadcrumb"><a href="../index.html#projects">&larr; All projects</a></p>
+        <h1 id="intro-heading">SCOUT: getting recruiters to the right people faster</h1>
+        <p>SCOUT is an AI resume screening tool. A recruiter uploads a job description and up to 200 resumes, and SCOUT ranks every candidate by how well they match, with a short reason for each score, in under a minute.</p>
+        <p>I built it for a client, and it's now live in early access.</p>
+        <figure>
+          <img src="../images/scout-homepage.jpg" alt="The SCOUT homepage: a dark navy page with the headline &quot;Hire smarter.&quot; in large white and teal letters, a Request access button, and stats for instant criteria extraction, under 60 seconds of processing time, and a 0 to 100 percent match score" width="1280" height="800">
+          <figcaption>The SCOUT homepage, now in early access.</figcaption>
+        </figure>
+      </section>
+
+      <section id="overview" aria-labelledby="overview-heading">
+        <h2 id="overview-heading">At a glance</h2>
+        <dl>
+          <dt>My role</dt>
+          <dd>Developer</dd>
+          <dt>Type</dt>
+          <dd>Client project</dd>
+          <dt>Timeline</dt>
+          <dd class="todo">TODO: start month and year to early access launch</dd>
+          <dt>Tools</dt>
+          <dd class="todo">TODO: languages, frameworks, AI model or API, hosting</dd>
+          <dt>Status</dt>
+          <dd>Live in early access</dd>
+        </dl>
+      </section>
+
+      <section id="problem" aria-labelledby="problem-heading">
+        <h2 id="problem-heading">The problem</h2>
+        <p>Going through resumes takes a long time. A lot of that time goes to candidates who don't meet the basic requirements for the job, and a recruiter has to read each one to find that out.</p>
+        <p>I wanted to take that first pass off the recruiter's plate without taking the decision away from them.</p>
+        <p class="todo">TODO: How did you learn about this problem? Who is the client, and what did they tell you? One or two concrete details help a lot here, such as how many resumes a typical opening gets or how long a first pass took them.</p>
+      </section>
+
+      <section id="how-it-works" aria-labelledby="how-heading">
+        <h2 id="how-heading">How it works</h2>
+        <figure>
+          <ol class="flow">
+            <li><strong>Upload</strong> A job description and up to 200 resumes.</li>
+            <li><strong>Extract</strong> SCOUT pulls the job's requirements out of the description.</li>
+            <li><strong>Score</strong> Every resume is checked against those requirements and given a 0 to 100 match score.</li>
+            <li><strong>Rank</strong> Candidates come back ranked, each score with a short explanation.</li>
+          </ol>
+          <figcaption>From upload to ranked list in under 60 seconds.</figcaption>
+        </figure>
+        <p>The explanation matters as much as the score. A recruiter shouldn't have to trust a number they can't check, so every result says <em>why</em> a candidate ranked where they did. The recruiter still makes the final call.</p>
+      </section>
+
+      <section id="process" aria-labelledby="process-heading">
+        <h2 id="process-heading">Process</h2>
+
+        <h3>1. Research and requirements</h3>
+        <p class="todo">TODO: What did you need to learn first? Meetings with the client, how recruiters screen today, tools you compared. 2 to 4 sentences or a short list.</p>
+
+        <h3>2. Planning and design</h3>
+        <p class="todo">TODO: Sketches, wireframes, or a user flow. How did you decide what the recruiter sees first?</p>
+        <p class="todo">FIGURE NEEDED: a photo of a sketch, or a wireframe screenshot (Figma, paper, whiteboard). Save it as images/scout-wireframe.jpg.</p>
+
+        <h3>3. Building it</h3>
+        <p class="todo">TODO: How it's built: front end, back end, how resumes are read, how the AI scoring works. Mention one technical decision and why you made it.</p>
+        <p class="todo">FIGURE NEEDED: a screenshot of the upload screen or results screen. Save it as images/scout-results.jpg.</p>
+
+        <h3>4. Testing and iteration</h3>
+        <p class="todo">TODO: What did testing show? What did you change because of client or user feedback? A before-and-after screenshot is strong evidence here.</p>
+      </section>
+
+      <section id="challenges" aria-labelledby="challenges-heading">
+        <h2 id="challenges-heading">Challenges</h2>
+        <ul class="todo">
+          <li>TODO: Challenge 1, and how you solved it (e.g. resumes in many formats, keeping scores consistent, speed with 200 files).</li>
+          <li>TODO: Challenge 2, and how you solved it.</li>
+        </ul>
+      </section>
+
+      <section id="results" aria-labelledby="results-heading">
+        <h2 id="results-heading">Results and what I learned</h2>
+        <p class="todo">TODO: Where SCOUT is now. Any numbers you can share, such as early access users, resumes screened, or time saved per opening.</p>
+        <p class="todo">TODO: What you learned, and what you would do differently. Tie it back to your help desk background if it fits.</p>
+        <p class="todo">TODO: What's next for SCOUT.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p><small>&copy; <time datetime="2026">2026</time> Viram Shah.</small></p>
+      <p><small><a href="../credits.html">Photo credits and AI use</a></small></p>
+      <p><a href="#home">Back to top</a></p>
+    </footer>
+  </body>
+</html>

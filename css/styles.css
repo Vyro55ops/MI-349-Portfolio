@@ -1032,6 +1032,133 @@ footer p {
   }
 }
 
+/* ==========================================================================
+   Case study pages (projects/*.html)
+   ========================================================================== */
+
+/* "All projects" link above the case study title */
+.breadcrumb {
+  font-family: var(--font-pixel);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+}
+
+/* "Read the case study" link on the project cards */
+.case-study-link {
+  font-family: var(--font-pixel);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+
+/* How-it-works flow: stacked steps on phones, a row of four on wider screens */
+.flow {
+  display: grid;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.flow li {
+  position: relative;
+  padding: 1rem 1.25rem;
+  background-color: var(--color-panel-dark);
+  border: var(--px) solid var(--color-lime);
+  border-radius: var(--radius);
+}
+
+.flow strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-family: var(--font-pixel);
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--color-coin);
+  text-transform: uppercase;
+}
+
+.flow strong::before {
+  counter-increment: step;
+  content: counter(step) ". ";
+}
+
+/* Arrow pointing to the next step */
+.flow li:not(:last-child)::after {
+  content: "\25BC";
+  content: "\25BC" / "";
+  position: absolute;
+  left: 50%;
+  bottom: -1.45rem;
+  transform: translateX(-50%);
+  font-size: 1rem;
+  color: var(--color-lime);
+}
+
+@media (min-width: 56rem) {
+  /* Case study hero: link and title across the top, photo beside the text */
+  #intro.case-hero > .breadcrumb,
+  #intro.case-hero > h1 {
+    grid-column: 1 / -1;
+  }
+
+  #intro.case-hero > figure {
+    grid-row: 3 / span 2;
+  }
+
+  /* Steps sit in a 2 by 2 grid; the numbers keep the order clear */
+  .flow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .flow li:not(:last-child)::after {
+    content: none;
+  }
+}
+
+/* Text for screen readers only */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Credits table */
+.credits-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.credits-table th,
+.credits-table td {
+  padding: 0.6rem 0.5rem;
+  border-bottom: 2px solid var(--color-muted);
+  text-align: left;
+  vertical-align: top;
+}
+
+.credits-table th {
+  font-family: var(--font-pixel);
+  font-size: 0.7rem;
+  font-weight: 400;
+  color: var(--color-coin);
+}
+
+/* Unfinished template content: impossible to miss, so it never ships */
+.todo {
+  padding: 0.75rem 1rem;
+  border: 3px dashed var(--color-pink);
+  color: var(--color-pink);
+}
+
+ul.todo {
+  padding-left: 2rem;
+  list-style: square;
+}
+
 /* Respect people who turn off motion */
 @media (prefers-reduced-motion: reduce) {
   html {

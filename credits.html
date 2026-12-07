@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Credits and AI Use | Viram Shah</title>
+    <meta name="description" content="Photo, font, and code credits for Viram Shah's portfolio, and a record of how AI tools were used to build it.">
+    <meta name="author" content="Viram Shah">
+    <meta name="theme-color" content="#18453b">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/theme.js"></script>
+  </head>
+  <body>
+    <a href="#main">Skip to main content</a>
+
+    <header id="home">
+      <a href="index.html" aria-label="VS, Viram Shah, home">
+        <svg width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="logo-title">
+          <title id="logo-title">Viram Shah logo</title>
+          <rect x="2" y="2" width="60" height="60" fill="#18453b"/>
+          <text x="32" y="42" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle">VS</text>
+        </svg>
+      </a>
+      <p><strong>Viram Shah</strong><br><small>From fixing the tech to building it</small></p>
+
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html#intro">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#experience">Experience</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="photos" aria-labelledby="photos-heading">
+        <h2 id="photos-heading">Photo credits</h2>
+        <p>Screenshots of my own projects are mine. Stock photos come from <a href="https://unsplash.com/">Unsplash</a> and are used under the <a href="https://unsplash.com/license">Unsplash License</a>.</p>
+        <table class="credits-table">
+          <caption class="visually-hidden">Source of each image on the site</caption>
+          <thead>
+            <tr>
+              <th scope="col">Image</th>
+              <th scope="col">Where it's used</th>
+              <th scope="col">Source</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>SCOUT homepage</td>
+              <td>Projects, SCOUT case study</td>
+              <td>My own screenshot</td>
+            </tr>
+            <tr>
+              <td>Laptop showing code on a desk</td>
+              <td>Home</td>
+              <td class="todo">TODO: Photo by [photographer name] on Unsplash, linked to the photo's Unsplash page</td>
+            </tr>
+            <tr>
+              <td>Two people working at a laptop</td>
+              <td>Experience</td>
+              <td class="todo">TODO: Photo by [photographer name] on Unsplash, linked to the photo's Unsplash page</td>
+            </tr>
+            <tr>
+              <td>Student writing in a notebook</td>
+              <td>Projects, Sparxley</td>
+              <td class="todo">TODO: Photo by [photographer name] on Unsplash, or "My own photo"</td>
+            </tr>
+            <tr>
+              <td>Books with an apple and blocks</td>
+              <td>Projects, SAT Prep</td>
+              <td class="todo">TODO: Photo by [photographer name] on Unsplash, or "My own photo"</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="code" aria-labelledby="code-heading">
+        <h2 id="code-heading">Fonts and code</h2>
+        <ul>
+          <li><a href="https://fonts.google.com/specimen/Press+Start+2P">Press Start 2P</a> by CodeMan38 and <a href="https://fonts.google.com/specimen/VT323">VT323</a> by Peter Hull, from Google Fonts under the SIL Open Font License.</li>
+          <li><a href="https://github.com/mattboldt/typed.js">Typed.js</a> by Matt Boldt, under the MIT License, for the typing headline.</li>
+        </ul>
+      </section>
+
+      <section id="ai" aria-labelledby="ai-heading">
+        <h2 id="ai-heading">How I used AI</h2>
+        <p>I used AI tools for parts of this site. Everything below was reviewed, tested, and edited by me before it went live. The projects, experience, and writing about my own work are mine.</p>
+
+        <h3>Projects section layout</h3>
+        <ul>
+          <li><strong>Tool:</strong> Claude Code (model: Claude Opus 5.5), in VS Code.</li>
+          <li><strong>What it did:</strong> assisted with the responsive CSS Grid layout for the Projects section. I wrote and adjusted the rest.</li>
+          <li><strong>Prompt:</strong> recorded in full in <code>css/styles.css</code>, above the "AI-authored section" block.</li>
+        </ul>
+
+        <h3>JavaScript integration cleanup</h3>
+        <ul>
+          <li><strong>Tool:</strong> Claude (model: Claude Opus 5.5).</li>
+          <li><strong>What it did:</strong> helped clean up how the JavaScript features are wired into the site: the light/dark mode toggle (<code>js/theme.js</code>) and the Typed.js typing headline (<code>js/typing.js</code>).</li>
+          <li><strong>What I did:</strong> chose the features, tested them in the browser, and reviewed the changes before merging.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p><small>&copy; <time datetime="2026">2026</time> Viram Shah.</small></p>
+      <p><a href="#home">Back to top</a></p>
+    </footer>
+  </body>
+</html>
