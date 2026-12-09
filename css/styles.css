@@ -483,8 +483,8 @@ blockquote {
 }
 
 blockquote::before {
-  content: "TIP";
-  content: "TIP" / "";
+  content: "QUOTE";
+  content: "QUOTE" / "";
   position: absolute;
   top: -0.8rem;
   left: 1rem;
