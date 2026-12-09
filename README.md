@@ -8,12 +8,12 @@ The portfolio of Viram Shah, an Information Science student at Michigan State Un
 
 ## Features
 
-- **Retro arcade design.** Pixel fonts, framed "dialog box" panels, and chunky game buttons, built in plain CSS.
-- **Light and dark mode.** A toggle that remembers your choice and follows your device setting until you pick one.
-- **Typing headline.** The intro types itself out with [Typed.js](https://github.com/mattboldt/typed.js), and is skipped for anyone who turns off motion.
-- **Mobile-first layout.** Five breakpoints (30, 40, 56, 72 and 90rem), from a single column on phones to a sticky sidebar on laptops.
-- **Accessible by default.** Semantic landmarks, labeled sections, a skip link, visible focus styles, and color contrast that passes WCAG AA in both themes.
-- **Project case studies.** Each project gets its own page covering the problem, the process, and the result.
+- Retro arcade look in plain CSS: pixel fonts, framed panels, and game-window cards
+- Light and dark mode that remembers your choice
+- A typing headline (Typed.js) that's skipped if you've turned off motion on your device
+- Mobile-first layout with breakpoints at 30, 40, 56, 72 and 90rem
+- Skip link, labeled landmarks and sections, visible focus styles, and WCAG AA contrast in both themes
+- A case study page for each featured project
 
 ## Built with
 

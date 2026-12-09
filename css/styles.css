@@ -535,23 +535,61 @@ dd {
   margin: 0.25rem 0 0;
 }
 
-/* ---------- Experience and project cards ---------- */
+/* ---------- Experience and project cards ----------
+   Each card is a small game window: an even pixel frame, a green title
+   bar, and a hard drop shadow like the nav buttons. Hovering "selects"
+   the card the way a game menu does: the frame turns gold and a cursor
+   appears beside the title. */
 article {
   margin-top: 2rem;
-  padding: 0.5rem 1.5rem 1.25rem;
+  padding: 0 1.25rem 1.25rem;
   background-color: var(--color-panel-dark);
   border: var(--px) solid var(--color-muted);
-  border-left: calc(var(--px) * 3) solid var(--color-lime);
   border-radius: var(--radius);
+  box-shadow: 6px 6px 0 0 var(--color-shadow);
+  overflow: hidden;
   transition: border-color 0.2s steps(2);
 }
 
-article:hover {
+/* Title bar across the top of the window */
+article h3 {
+  display: flex;
+  gap: 0.6rem;
+  align-items: baseline;
+  margin: 0 -1.25rem 1rem;
+  padding: 0.85rem 1.25rem 0.75rem;
+  background-color: var(--color-green);
+  background-image: var(--scanlines);
+  border-bottom: var(--px) solid var(--color-muted);
+  color: var(--color-on-dark);
+  line-height: 1.5;
+  transition: border-color 0.2s steps(2);
+}
+
+/* Menu cursor: always takes up its space so nothing shifts, and only
+   shows when the card is hovered or something inside it has focus */
+article h3::before {
+  content: "\25B6";
+  content: "\25B6" / "";
+  flex: none;
+  font-size: 0.7em;
+  color: transparent;
+  transition: color 0.2s steps(2);
+}
+
+article:hover,
+article:focus-within {
   border-color: var(--color-coin);
 }
 
-article h3 {
-  margin-top: 1.25rem;
+article:hover h3,
+article:focus-within h3 {
+  border-bottom-color: var(--color-coin);
+}
+
+article:hover h3::before,
+article:focus-within h3::before {
+  color: var(--color-on-dark-focus);
 }
 
 article ul {
