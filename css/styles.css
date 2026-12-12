@@ -443,6 +443,18 @@ main > section > figure img {
   transform: rotate(1.5deg);
 }
 
+/* Portrait: a capped size, centered in its space at every screen width */
+#intro > figure {
+  justify-self: center;
+  width: 100%;
+  max-width: 20rem;
+  margin-inline: auto;
+}
+
+#intro > figure img {
+  width: 100%;
+}
+
 main > section > figure img:hover {
   transform: rotate(0deg) scale(1.02);
 }
