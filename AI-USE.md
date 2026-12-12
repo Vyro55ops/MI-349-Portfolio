@@ -14,3 +14,9 @@ I used AI tools for parts of this portfolio. Everything listed here was reviewed
 - **Tool:** Claude (model: Claude Opus 5.5)
 - **What it did:** helped clean up how the JavaScript features are wired into the site: the light/dark mode toggle (`js/theme.js`) and the Typed.js typing headline (`js/typing.js`)
 - **What I did:** chose the features, tested them in the browser, and reviewed the changes before merging.
+
+## 3. The FRIDGE (separate repository)
+
+- **Tool:** Claude
+- **What it did:** co-wrote some commits in The FRIDGE's repository, including the username/password login with MongoDB and session auth, and fixes to the Azure deployment workflow
+- **What I did:** planned the app and its features, wrote and tested the rest, and reviewed every AI-assisted change before merging.

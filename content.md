@@ -51,7 +51,7 @@ This applies to both of my fields. In IT support, a rushed fix usually turns int
 
 ## Experience
 
-Image: `images/experience-teamwork.jpg`, caption: "Working through a problem together at a laptop."
+Image: `images/experience-help-desk.jpg`, caption: "At my help desk station during my internship at CCS Technology Group."
 
 ### Digital Classroom Support, Michigan State University IT
 
@@ -86,7 +86,7 @@ I worked with the Managed Services team, managing end-user accounts and building
 
 ## Projects
 
-Client work and personal projects. SCOUT is for recruiters, Sparxley is for MSU students, and the SAT prep app is for a client's students.
+Client work and personal projects. SCOUT is for recruiters, Sparxley is for MSU students, and The FRIDGE is for anyone researching stocks.
 
 ### SCOUT: AI Resume Screening
 
@@ -108,13 +108,15 @@ Sparxley is an AI assistant that pulls information from MSU's learning managemen
 
 Each course in D2L keeps its own due dates, announcements, and assignments, so getting a full picture of the week means checking every class one by one. Sparxley collects all of that into a single view.
 
-### SAT Prep Web App
+### The FRIDGE: Stock Research App
 
-Developer · In progress, built for a client
+Developer · Deployed on Azure
 
-Image: `images/sat-prep-books.jpg`, caption: "Studying for the SAT."
+Image: `images/fridge-landing.jpg`, caption: "The FRIDGE landing page."
 
-A web application that helps students prepare for the SAT. It's being developed for a client who plans to distribute it to students.
+The FRIDGE is a stock research web app. Search a ticker and it shows the live price, a 30-day chart, and a letter grade from A to F.
+
+The Freezer is a practice portfolio. You pick an amount, it buys in at that day's opening price, and you track the gain or loss over time. Accounts are stored in MongoDB, and each push to main deploys to Azure through GitHub Actions.
 
 ## Contact
 

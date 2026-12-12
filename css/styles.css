@@ -626,7 +626,7 @@ article li::before {
    Write the responsive layout for the Projects section of my portfolio.
    The markup is <section id="projects"> containing, in order: an <h2>, an
    intro <p>, and three <article> cards (#project-scout, #project-sparxley,
-   #project-sat). Each card contains an <h3>, a <p> with a <small> meta line,
+   #project-fridge). Each card contains an <h3>, a <p> with a <small> meta line,
    a <figure> with an <img> and <figcaption>, and one or two description <p>s.
    Use CSS Grid for this two-dimensional layout. Write it mobile-first: the
    base rules are for small phones, and each @media query uses min-width to
@@ -637,7 +637,7 @@ article li::before {
    - 40rem: a little more gap between cards.
    - 56rem: two columns. SCOUT is the featured project, so it spans both
      columns and becomes its own grid: screenshot on the left, title and meta
-     across the top, description text on the right. Sparxley and SAT Prep sit
+     across the top, description text on the right. Sparxley and The FRIDGE sit
      side by side below it. Use subgrid so the titles, meta lines, photos and
      text in those two cards line up row by row even though the cards hold
      different amounts of text.
@@ -704,10 +704,10 @@ article li::before {
     grid-column: 2;
   }
 
-  /* Sparxley and SAT Prep: each card takes five rows of the parent grid and
+  /* Sparxley and The FRIDGE: each card takes five rows of the parent grid and
      uses subgrid, so title, meta, photo and text line up across the pair */
   #project-sparxley,
-  #project-sat {
+  #project-fridge {
     display: grid;
     grid-row: span 5;
     grid-template-rows: subgrid;
