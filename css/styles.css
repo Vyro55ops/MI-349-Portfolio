@@ -1077,41 +1077,6 @@ footer p {
   }
 }
 
-/* ==========================================================================
-   Credits page
-   ========================================================================== */
-
-/* Text for screen readers only */
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-}
-
-/* Credits table */
-.credits-table {
-  width: 100%;
-  border-collapse: collapse;
-}
-
-.credits-table th,
-.credits-table td {
-  padding: 0.6rem 0.5rem;
-  border-bottom: 2px solid var(--color-muted);
-  text-align: left;
-  vertical-align: top;
-}
-
-.credits-table th {
-  font-family: var(--font-pixel);
-  font-size: 0.7rem;
-  font-weight: 400;
-  color: var(--color-coin);
-}
-
 /* Respect people who turn off motion */
 @media (prefers-reduced-motion: reduce) {
   html {

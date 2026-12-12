@@ -30,9 +30,9 @@ Image: `images/viram-portrait.jpg`
 
 ## About me
 
-I started working in IT in high school, through my district's internship program at a managed services company. My first real job in tech was answering help desk calls, setting up accounts, and building computers for new hires on a one-week deadline. I've been on the support side of technology ever since, first with MSU's Digital Strategies & Services team and now with MSU IT, keeping classrooms and computer labs running.
+I started working in IT in high school, through my district's internship program at a managed services company. My first real job in tech was answering help desk calls, setting up accounts, and building computers for new hires on a one-week deadline. Since then, I've been on the support side of technology, first with MSU's Digital Strategies & Services team and now with MSU IT, keeping classrooms and computer labs running.
 
-Support work shows you *where people get stuck*. A lot of the tickets I handled came from systems that didn't explain themselves well. After enough of them, I wanted to build software myself, and build it so people don't have to call for help to use it.
+Support work shows you *where people get stuck*. Many of the tickets I handled came from software that didn't explain itself well. After receiving enough help desk tickets, I wanted to build software myself, designed so people can use it without calling for help.
 
 That's why I chose Information Science: it covers how people find and use information, not only how the software is built.
 
@@ -90,7 +90,7 @@ Client work and personal projects. SCOUT is for recruiters, Sparxley is for MSU 
 
 ### SCOUT: AI Resume Screening
 
-SCOUT is a resume screening tool for recruiters. Going through resumes takes a long time, and much of it goes to candidates who don't meet the basic requirements. A recruiter uploads a job description and up to 200 resumes, and SCOUT ranks every candidate by how well they match, with a short reason for each score.
+SCOUT is a resume screening tool for recruiters. Going through resumes manually takes a long time, since recruiters have to evaluate each candidate independently to see whether the candidate meets the job's basic requirements. With SCOUT, a recruiter can upload a job description and up to 200 resumes, and SCOUT ranks every candidate by how well they match, with a short reason for each score.
 
 Image: `images/scout-homepage.jpg`, caption: "The SCOUT homepage, now in early access."
 
@@ -131,7 +131,6 @@ Built with
 - Sparxley reads their courses, assignments, grades, and announcements through D2L's API, or by logging in to D2L in an automated browser with Selenium.
 - Students type or speak a question. Voice input uses speech recognition.
 - Students can upload PDFs, like a syllabus, and ask questions about them.
-- Answers are generated with the OpenAI API.
 
 ### The FRIDGE: Stock Research App
 
@@ -154,8 +153,6 @@ Built with
 - Each stock gets an A to F grade based on its P/E, momentum, volatility, and market cap.
 - Midnight Run picks a random stock and shows its full analysis.
 - In The Freezer, you pick an amount, buy in at that day's opening price, and track the gain or loss over time.
-- Accounts use a username and password. Passwords are hashed with bcrypt and stored in MongoDB.
-- Each push to the main branch is built and deployed to Azure App Service with GitHub Actions.
 
 ## Contact
 

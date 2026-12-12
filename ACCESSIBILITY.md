@@ -10,13 +10,11 @@ Audit of the portfolio site at <https://viram-portfolio-26.netlify.app/>.
 | December 6, 2026 | Mobile | 98 | 100 | 96 | 100 |
 | December 6, 2026 | Desktop | 100 | 100 | 96 | 100 |
 
-The credits page also scores 100 for accessibility on mobile.
-
 ![Lighthouse accessibility score of 100](images/accessibility-score-100.png)
 
 ## W3C validation
 
-- **HTML:** `index.html` and `credits.html` pass the [Nu HTML Checker](https://validator.w3.org/nu/) with no errors or warnings.
+- **HTML:** `index.html` passes the [Nu HTML Checker](https://validator.w3.org/nu/) with no errors or warnings.
 - **CSS:** the W3C CSS validator flags some modern CSS it doesn't support yet: `var()` inside shorthands, `color-scheme`, `text-underline-offset`, `subgrid`, and alt text in `content` (`content: "x" / ""`). These are valid CSS and work in current browsers.
 
 ## What the site does for accessibility

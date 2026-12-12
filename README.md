@@ -16,4 +16,12 @@ Clone the repo and open `index.html` in a browser.
 
 ## Credits
 
-Photo credits are on the site's [credits page](https://viram-portfolio-26.netlify.app/credits.html). AI use is documented in [AI-USE.md](AI-USE.md).
+| Image | Source |
+|---|---|
+| Portrait (Home) | My own photo |
+| Help desk workstation (Experience) | Photo courtesy of CCS Technology Group |
+| SCOUT, Sparxley, and The FRIDGE screenshots (Projects) | My own screenshots |
+
+Fonts: [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P) by CodeMan38 and [VT323](https://fonts.google.com/specimen/VT323) by Peter Hull, SIL Open Font License. [Typed.js](https://github.com/mattboldt/typed.js) by Matt Boldt, MIT License.
+
+AI use is documented in [AI-USE.md](AI-USE.md).
