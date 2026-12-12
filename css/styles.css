@@ -567,12 +567,24 @@ article li::before {
   margin: 1.25rem 0;
 }
 
+/* "How it works" label inside each project case study */
+#projects article h4 {
+  margin: 1.5rem 0 0.5rem;
+  font-family: var(--font-pixel);
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--color-coin);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
 /* ==========================================================================
    AI-AUTHORED SECTION: Projects layout
    Tool: Claude Code (model: Claude Opus 5.5), run in VS Code.
    Scope: this file only. The AI was told not to edit index.html.
-   Output: every rule from here down to the "END AI-AUTHORED SECTION"
-   comment, unedited.
+   Output: the rules from here down to the "END AI-AUTHORED SECTION"
+   comment started from the AI's answer. I later removed its two-column
+   56rem and 90rem layouts so each project card is a full-width case study.
 
    PROMPT:
    "Edit only css/styles.css. Do not change index.html or any other file.
@@ -621,59 +633,6 @@ article li::before {
 @media (min-width: 40rem) {
   #projects {
     gap: 2rem;
-  }
-}
-
-/* 56rem: two columns, with SCOUT featured across the top */
-@media (min-width: 56rem) {
-  #projects {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  /* SCOUT spans both columns and lays out its own content in a grid */
-  #project-scout {
-    grid-column: 1 / -1;
-    display: grid;
-    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
-    column-gap: 1.75rem;
-    align-items: start;
-  }
-
-  /* Title and meta line run across the top of the card */
-  #project-scout > h3,
-  #project-scout > p:first-of-type {
-    grid-column: 1 / -1;
-  }
-
-  /* Screenshot on the left, spanning both description rows */
-  #project-scout > figure {
-    grid-column: 1;
-    grid-row: 3 / span 2;
-    margin: 0;
-  }
-
-  /* Description paragraphs on the right */
-  #project-scout > p:not(:first-of-type) {
-    grid-column: 2;
-  }
-
-  /* Sparxley and The FRIDGE: each card takes six rows of the parent grid and
-     uses subgrid, so title, meta, photo and text line up across the pair */
-  #project-sparxley,
-  #project-fridge {
-    display: grid;
-    grid-row: span 6;
-    grid-template-rows: subgrid;
-    row-gap: 0;
-    align-content: start;
-  }
-}
-
-/* 90rem: the SCOUT screenshot gets a bigger share of the row */
-@media (min-width: 90rem) {
-  #project-scout {
-    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-    column-gap: 2.25rem;
   }
 }
 
@@ -1024,88 +983,8 @@ footer p {
 }
 
 /* ==========================================================================
-   Case study pages (projects/*.html)
+   Credits page
    ========================================================================== */
-
-/* "All projects" link above the case study title */
-.breadcrumb {
-  font-family: var(--font-pixel);
-  font-size: 0.7rem;
-  text-transform: uppercase;
-}
-
-/* "Read the case study" link on the project cards */
-.case-study-link {
-  font-family: var(--font-pixel);
-  font-size: 0.75rem;
-  text-transform: uppercase;
-}
-
-/* How-it-works flow: stacked steps on phones, a row of four on wider screens */
-.flow {
-  display: grid;
-  gap: 1.5rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  counter-reset: step;
-}
-
-.flow li {
-  position: relative;
-  padding: 1rem 1.25rem;
-  background-color: var(--color-panel-dark);
-  border: var(--px) solid var(--color-lime);
-  border-radius: var(--radius);
-}
-
-.flow strong {
-  display: block;
-  margin-bottom: 0.5rem;
-  font-family: var(--font-pixel);
-  font-size: 0.75rem;
-  font-weight: 400;
-  color: var(--color-coin);
-  text-transform: uppercase;
-}
-
-.flow strong::before {
-  counter-increment: step;
-  content: counter(step) ". ";
-}
-
-/* Arrow pointing to the next step */
-.flow li:not(:last-child)::after {
-  content: "\25BC";
-  content: "\25BC" / "";
-  position: absolute;
-  left: 50%;
-  bottom: -1.45rem;
-  transform: translateX(-50%);
-  font-size: 1rem;
-  color: var(--color-lime);
-}
-
-@media (min-width: 56rem) {
-  /* Case study hero: one column, so the screenshot sits under the summary */
-  #intro.case-hero {
-    display: block;
-  }
-
-  #intro.case-hero > figure {
-    max-width: 44rem;
-    margin: 1.5rem auto 0;
-  }
-
-  /* Steps sit in a 2 by 2 grid; the numbers keep the order clear */
-  .flow {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .flow li:not(:last-child)::after {
-    content: none;
-  }
-}
 
 /* Text for screen readers only */
 .visually-hidden {

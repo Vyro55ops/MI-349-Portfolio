@@ -1,6 +1,6 @@
 # Portfolio content
 
-Plain-text copy of every section on the home page (`index.html`), kept in sync with the site. Each project's full case study is in `projects/`.
+Plain-text copy of every section on the home page (`index.html`), kept in sync with the site.
 
 ## Header
 
@@ -90,39 +90,72 @@ Client work and personal projects. SCOUT is for recruiters, Sparxley is for MSU 
 
 ### SCOUT: AI Resume Screening
 
-Solo developer · Client project · Live in early access
+SCOUT is a resume screening tool for recruiters. Going through resumes takes a long time, and much of it goes to candidates who don't meet the basic requirements. A recruiter uploads a job description and up to 200 resumes, and SCOUT ranks every candidate by how well they match, with a short reason for each score.
 
 Image: `images/scout-homepage.jpg`, caption: "The SCOUT homepage, now in early access."
 
-I built SCOUT to help recruiters get through resumes faster. Going through resumes takes a long time, and a lot of that time goes to people who don't meet the basic requirements for the job. SCOUT handles that first pass so the recruiter doesn't have to.
+My role
+:   Solo developer, client project
 
-A recruiter uploads a job description and up to 200 resumes. SCOUT figures out what the job requires, checks every resume against it, and ranks the candidates by how well they match, all in under a minute. Every score comes with a short explanation, so the recruiter can see the reasoning behind it. The recruiter still makes the final call.
+Timeline
+:   May 2026 to present, live in early access
 
-Case study: `projects/scout.html`
+Built with
+:   Python, HTML, CSS
 
-### Sparxley AI Assistant
+#### How it works
 
-Solo developer · In progress
+- SCOUT pulls the job's requirements out of the description.
+- Every resume is checked against those requirements and given a 0 to 100 match score.
+- Candidates come back ranked in under a minute, each score with a short explanation.
+- The recruiter reads the reasoning and still decides who moves forward.
 
-Image: `images/sparxley-chat.jpg`, caption: "Sparxley's chat screen."
+### Sparxley: AI Assistant for MSU Students
 
-Sparxley is an AI assistant that pulls information from MSU's learning management system, D2L, and gives students one view of their tasks and assignments for the week.
+Sparxley is an AI assistant that connects to MSU's learning management system, D2L. Each course in D2L keeps its own due dates, announcements, and assignments, so seeing the whole week means checking every class one by one. Sparxley pulls that into one place, and students can ask questions about it by typing or talking.
 
-Without it, each course in D2L keeps its own due dates, announcements, and assignments, so seeing the whole week means checking every class one by one.
+Image: `images/sparxley-chat.jpg`, caption: "Sparxley's chat screen, with the voice, D2L mode, and file upload controls."
 
-Case study: `projects/sparxley.html`
+My role
+:   Solo developer
+
+Timeline
+:   January 2026 to present
+
+Built with
+:   Python, Flask, the OpenAI API, the D2L Brightspace API, Selenium, SpeechRecognition, PyPDF2, HTML, CSS, JavaScript
+
+#### How it works
+
+- Students create an account and connect their MSU D2L login.
+- Sparxley reads their courses, assignments, grades, and announcements through D2L's API, or by logging in to D2L in an automated browser with Selenium.
+- Students type or speak a question. Voice input uses speech recognition.
+- Students can upload PDFs, like a syllabus, and ask questions about them.
+- Answers are generated with the OpenAI API.
 
 ### The FRIDGE: Stock Research App
 
-Developer · Deployed on Azure
+The FRIDGE is a stock research web app. Search a ticker and it shows the live price, a 30-day chart, and a letter grade from A to F. The Freezer is a practice portfolio for trying out picks with pretend money.
 
-Image: `images/fridge-stock-card.jpg`, caption: "A sample stock card from The FRIDGE."
+Image: `images/fridge-stock-card.jpg`, caption: "A sample stock card from The FRIDGE's landing page."
 
-The FRIDGE is a stock research web app. Search a ticker and it shows the live price, a 30-day chart, and a letter grade from A to F.
+My role
+:   Developer
 
-The Freezer is a practice portfolio. You pick an amount, it buys in at that day's opening price, and you track the gain or loss over time. Accounts are stored in MongoDB, and each push to main deploys to Azure through GitHub Actions.
+Timeline
+:   2026 to present, 135 commits so far
 
-Case study: `projects/fridge.html`
+Built with
+:   Node.js, Express, MongoDB, express-session, bcrypt, WebSockets, HTML, CSS, JavaScript, Azure App Service, GitHub Actions
+
+#### How it works
+
+- Search any ticker for its live price, volume, market cap, and P/E, plus a chart with 7, 14, and 30-day views.
+- Each stock gets an A to F grade based on its P/E, momentum, volatility, and market cap.
+- Midnight Run picks a random stock and shows its full analysis.
+- In The Freezer, you pick an amount, buy in at that day's opening price, and track the gain or loss over time.
+- Accounts use a username and password. Passwords are hashed with bcrypt and stored in MongoDB.
+- Each push to the main branch is built and deployed to Azure App Service with GitHub Actions.
 
 ## Contact
 
