@@ -175,19 +175,21 @@
             <dt>Built with</dt>
             <dd>Python, Flask, the OpenAI API, Selenium, SpeechRecognition, PyPDF2, HTML, CSS, JavaScript</dd>
           </dl>
-          <h4>How it works</h4>
-          <ul>
-            <li>Students create an account and connect their MSU D2L login.</li>
-            <li>Sparxley reads their courses, assignments, grades, and announcements by logging in to D2L in an automated browser with Selenium.</li>
-            <li>Students type or speak a question. Voice input uses speech recognition.</li>
-            <li>Students can upload PDFs, like a syllabus, and ask questions about them.</li>
-          </ul>
-          <h4>Challenges</h4>
-          <ul>
-            <li>I couldn't get an API key for D2L, so I used Selenium to log in to D2L as a proof of concept.</li>
-            <li>The first time I ran it, the parser wouldn't parse the pages and got stuck on a waiting status.</li>
-            <li>Getting the voice and PDF upload controls to show up was tricky, because they kept glitching and wouldn't stay visible.</li>
-          </ul>
+          <div>
+            <h4>How it works</h4>
+            <ul>
+              <li>Students create an account and connect their MSU D2L login.</li>
+              <li>Sparxley reads their courses, assignments, grades, and announcements by logging in to D2L in an automated browser with Selenium.</li>
+              <li>Students type or speak a question. Voice input uses speech recognition.</li>
+              <li>Students can upload PDFs, like a syllabus, and ask questions about them.</li>
+            </ul>
+            <h4>Challenges</h4>
+            <ul>
+              <li>I couldn't get an API key for D2L, so I used Selenium to log in to D2L as a proof of concept.</li>
+              <li>The first time I ran it, the parser wouldn't parse the pages and got stuck on a waiting status.</li>
+              <li>Getting the voice and PDF upload controls to show up was tricky, because they kept glitching and wouldn't stay visible.</li>
+            </ul>
+          </div>
         </article>
 
         <article id="project-fridge" aria-labelledby="project-fridge-heading">
@@ -205,23 +207,25 @@
             <dt>Built with</dt>
             <dd>Node.js, Express, MongoDB, express-session, bcrypt, WebSockets, HTML, CSS, JavaScript, Azure App Service, GitHub Actions</dd>
           </dl>
-          <h4>How it works</h4>
           <div>
+            <h4>How it works</h4>
+            <div>
+              <ul>
+                <li>Search any ticker for its live price, volume, market cap, and P/E, plus a chart with 7-, 14-, and 30-day views.</li>
+                <li>Each stock gets an A to F grade based on its P/E, momentum, volatility, and market cap.</li>
+                <li>Midnight Run picks a random stock and shows its full analysis.</li>
+                <li>In The Freezer, you pick an amount, buy in at that day's opening price, and track the gain or loss over time.</li>
+              </ul>
+              <figure>
+                <a href="images/fridge-architecture.svg"><img src="images/fridge-architecture.svg" alt="Diagram of how The FRIDGE is built: the browser talks to a Node.js and Express server on Azure App Service over HTTP and a WebSocket for live prices. The server gets prices and price history from a free stock data API and stores accounts, with bcrypt-hashed passwords, in MongoDB. Pushing to GitHub runs GitHub Actions, which deploys the server to Azure." width="900" height="560" loading="lazy"></a>
+                <figcaption>How The FRIDGE's pieces connect. Select the diagram to see it full size.</figcaption>
+              </figure>
+            </div>
+            <h4>Challenges</h4>
             <ul>
-              <li>Search any ticker for its live price, volume, market cap, and P/E, plus a chart with 7-, 14-, and 30-day views.</li>
-              <li>Each stock gets an A to F grade based on its P/E, momentum, volatility, and market cap.</li>
-              <li>Midnight Run picks a random stock and shows its full analysis.</li>
-              <li>In The Freezer, you pick an amount, buy in at that day's opening price, and track the gain or loss over time.</li>
+              <li>The hardest part was finding a free API for live stock data.</li>
             </ul>
-            <figure>
-              <a href="images/fridge-architecture.svg"><img src="images/fridge-architecture.svg" alt="Diagram of how The FRIDGE is built: the browser talks to a Node.js and Express server on Azure App Service over HTTP and a WebSocket for live prices. The server gets prices and price history from a free stock data API and stores accounts, with bcrypt-hashed passwords, in MongoDB. Pushing to GitHub runs GitHub Actions, which deploys the server to Azure." width="900" height="560" loading="lazy"></a>
-              <figcaption>How The FRIDGE's pieces connect. Select the diagram to see it full size.</figcaption>
-            </figure>
           </div>
-          <h4>Challenges</h4>
-          <ul>
-            <li>The hardest part was finding a free API for live stock data.</li>
-          </ul>
         </article>
       </section>
 

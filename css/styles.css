@@ -619,7 +619,9 @@ article li::before {
    Output: the rules from here down to the "END AI-AUTHORED SECTION"
    comment started from the AI's answer. I later changed the 56rem and 90rem
    selectors to fit the case study cards (summary, screenshot, details list,
-   "How it works" and "Challenges" lists) and the eight-row subgrid.
+   "How it works" and "Challenges" lists) and the five-row subgrid: the title,
+   summary, screenshot and details line up, and the lists below them flow
+   freely so a taller card never leaves a gap in the shorter one.
 
    PROMPT:
    "Edit only css/styles.css. Do not change index.html or any other file.
@@ -710,13 +712,13 @@ article li::before {
     grid-column: 1 / -1;
   }
 
-  /* Sparxley and The FRIDGE: each card takes eight rows of the parent grid and
+  /* Sparxley and The FRIDGE: each card takes five rows of the parent grid and
      uses subgrid, so title, summary, screenshot, details and lists line up
      across the pair */
   #project-sparxley,
   #project-fridge {
     display: grid;
-    grid-row: span 8;
+    grid-row: span 5;
     grid-template-rows: subgrid;
     row-gap: 0;
     align-content: start;
