@@ -110,6 +110,12 @@ Built with
 - Candidates come back ranked in under a minute, each score with a short explanation.
 - The recruiter reads the reasoning and still decides who moves forward.
 
+#### What I learned
+
+- The hardest part was getting the AI to apply its criteria consistently. It kept fixating on certain parts of a resume, so I had to keep fine-tuning it.
+- The client asked me to change the look of the website, so I updated the design to match what they wanted.
+- With my next client, I hope to work with them for a longer period so I can really fine-tune the product.
+
 ### Sparxley: AI Assistant for MSU Students
 
 Sparxley is an AI assistant that connects to MSU's learning management system, D2L. Each course in D2L keeps its own due dates, announcements, and assignments, so seeing the whole week means checking every class one by one. Sparxley pulls that into one place, and students can ask questions about it by typing or talking.
@@ -123,14 +129,20 @@ Timeline
 :   January 2025 to present
 
 Built with
-:   Python, Flask, the OpenAI API, the D2L Brightspace API, Selenium, SpeechRecognition, PyPDF2, HTML, CSS, JavaScript
+:   Python, Flask, the OpenAI API, Selenium, SpeechRecognition, PyPDF2, HTML, CSS, JavaScript
 
 #### How it works
 
 - Students create an account and connect their MSU D2L login.
-- Sparxley reads their courses, assignments, grades, and announcements through D2L's API, or by logging in to D2L in an automated browser with Selenium.
+- Sparxley reads their courses, assignments, grades, and announcements by logging in to D2L in an automated browser with Selenium.
 - Students type or speak a question. Voice input uses speech recognition.
 - Students can upload PDFs, like a syllabus, and ask questions about them.
+
+#### What I learned
+
+- I couldn't get an API key for D2L, so I used Selenium to log in to D2L as a proof of concept.
+- The first time I ran it, the parser wouldn't parse the pages and got stuck on a waiting status.
+- Getting the voice and PDF upload controls to show up was tricky, because they kept glitching and wouldn't stay visible.
 
 ### The FRIDGE: Stock Research App
 
@@ -153,6 +165,13 @@ Built with
 - Each stock gets an A to F grade based on its P/E, momentum, volatility, and market cap.
 - Midnight Run picks a random stock and shows its full analysis.
 - In The Freezer, you pick an amount, buy in at that day's opening price, and track the gain or loss over time.
+
+Image: `images/fridge-architecture.svg`, caption: "How The FRIDGE's pieces connect. Select the diagram to see it full size."
+
+#### What I learned
+
+- Each stock's A to F grade is based on how the stock is performing.
+- The hardest part was finding a free API for live stock data.
 
 ## Contact
 

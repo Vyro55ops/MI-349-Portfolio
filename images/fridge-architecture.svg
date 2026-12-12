@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d">
+  <title id="t">How The FRIDGE is built</title>
+  <desc id="d">The browser talks to a Node.js and Express server on Azure App Service over HTTP and a WebSocket. The server gets prices from a free stock data API and stores accounts and sessions in MongoDB. Pushing to GitHub runs GitHub Actions, which deploys the server to Azure.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7dff9b"/>
+    </marker>
+  </defs>
+  <rect width="900" height="560" fill="#111a2e"/>
+  <g font-family="ui-monospace, Consolas, 'Courier New', monospace" text-anchor="middle">
+    <!-- Browser -->
+    <rect x="20" y="60" width="190" height="130" fill="#18213a" stroke="#c9d1e0" stroke-width="4"/>
+    <text x="115" y="105" font-size="22" font-weight="bold" fill="#ffd23f">Browser</text>
+    <text x="115" y="138" font-size="16" fill="#f1f3f8">HTML, CSS,</text>
+    <text x="115" y="162" font-size="16" fill="#f1f3f8">JavaScript</text>
+
+    <!-- Server -->
+    <rect x="340" y="40" width="240" height="170" fill="#18453b" stroke="#7dff9b" stroke-width="4"/>
+    <text x="460" y="88" font-size="22" font-weight="bold" fill="#ffd23f">Server</text>
+    <text x="460" y="122" font-size="16" fill="#f1f3f8">Node.js + Express</text>
+    <text x="460" y="148" font-size="16" fill="#f1f3f8">express-session</text>
+    <text x="460" y="182" font-size="14" fill="#c9d1e0">on Azure App Service</text>
+
+    <!-- MongoDB -->
+    <rect x="690" y="60" width="190" height="130" fill="#18213a" stroke="#c9d1e0" stroke-width="4"/>
+    <text x="785" y="105" font-size="22" font-weight="bold" fill="#ffd23f">MongoDB</text>
+    <text x="785" y="138" font-size="16" fill="#f1f3f8">accounts</text>
+    <text x="785" y="162" font-size="16" fill="#f1f3f8">(bcrypt hashes)</text>
+
+    <!-- Stock API -->
+    <rect x="340" y="290" width="240" height="100" fill="#18213a" stroke="#c9d1e0" stroke-width="4"/>
+    <text x="460" y="333" font-size="22" font-weight="bold" fill="#ffd23f">Stock data API</text>
+    <text x="460" y="365" font-size="16" fill="#f1f3f8">free tier</text>
+
+    <!-- Deploy row -->
+    <rect x="20" y="450" width="190" height="80" fill="#18213a" stroke="#c9d1e0" stroke-width="4"/>
+    <text x="115" y="498" font-size="20" font-weight="bold" fill="#ffd23f">GitHub repo</text>
+    <rect x="340" y="450" width="240" height="80" fill="#18213a" stroke="#c9d1e0" stroke-width="4"/>
+    <text x="460" y="488" font-size="20" font-weight="bold" fill="#ffd23f">GitHub Actions</text>
+    <text x="460" y="514" font-size="14" fill="#f1f3f8">build on push to main</text>
+    <rect x="690" y="450" width="190" height="80" fill="#18213a" stroke="#c9d1e0" stroke-width="4"/>
+    <text x="785" y="498" font-size="20" font-weight="bold" fill="#ffd23f">Azure deploy</text>
+
+    <!-- Arrows -->
+    <g stroke="#7dff9b" stroke-width="4" fill="none" marker-end="url(#a)">
+      <line x1="214" y1="95" x2="334" y2="95" marker-start="url(#a)"/>
+      <line x1="214" y1="165" x2="334" y2="165" stroke-dasharray="10 6" marker-start="url(#a)"/>
+      <line x1="584" y1="125" x2="686" y2="125" marker-start="url(#a)"/>
+      <line x1="460" y1="214" x2="460" y2="286" marker-start="url(#a)"/>
+      <line x1="214" y1="490" x2="334" y2="490"/>
+      <line x1="584" y1="490" x2="686" y2="490"/>
+    </g>
+    <g font-size="14" fill="#7dff9b">
+      <text x="274" y="84">HTTP</text>
+      <text x="274" y="190">WebSocket</text>
+      <text x="274" y="208">live prices</text>
+      <text x="476" y="256" text-anchor="start">prices, history</text>
+    </g>
+  </g>
+</svg>
