@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sparxley Case Study | Viram Shah</title>
+    <meta name="description" content="Sparxley is an AI assistant that connects to MSU D2L so students can see their week in one place. A project by Viram Shah.">
+    <meta name="author" content="Viram Shah">
+    <meta name="theme-color" content="#18453b">
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/styles.css">
+    <!-- Runs before the page paints so the saved dark/light theme shows right away -->
+    <script src="../js/theme.js"></script>
+
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Sparxley Case Study | Viram Shah">
+    <meta property="og:description" content="Sparxley is an AI assistant that connects to MSU D2L so students can see their week in one place. A project by Viram Shah.">
+    <meta property="og:image" content="https://viram-portfolio-26.netlify.app/images/sparxley-chat.jpg">
+    <meta property="og:url" content="https://viram-portfolio-26.netlify.app/projects/sparxley.html">
+    <meta name="twitter:card" content="summary_large_image">
+  </head>
+  <body>
+    <a href="#main">Skip to main content</a>
+
+    <header id="home">
+      <a href="../index.html" aria-label="VS, Viram Shah, home">
+        <svg width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="logo-title">
+          <title id="logo-title">Viram Shah logo</title>
+          <rect x="2" y="2" width="60" height="60" fill="#18453b"/>
+          <text x="32" y="42" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle">VS</text>
+        </svg>
+      </a>
+      <p><strong>Viram Shah</strong><br><small>IT support &middot; Web developer &middot; MSU</small></p>
+
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="../index.html#intro">Home</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#projects">Projects</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="intro" class="case-hero" aria-labelledby="intro-heading">
+        <p class="breadcrumb"><a href="../index.html#projects">&larr; All projects</a></p>
+        <h1 id="intro-heading">Sparxley: AI Assistant for MSU Students</h1>
+        <p>Sparxley is an AI assistant that connects to MSU's learning management system, D2L. Each course in D2L keeps its own due dates, announcements, and assignments, so seeing the whole week means checking every class one by one. Sparxley pulls that into one place, and students can ask questions about it by typing or talking.</p>
+        <figure>
+          <img src="../images/sparxley-chat.jpg" alt="Sparxley's chat screen: a green interface with a New Chat button, Voice and D2L Mode buttons at the top, suggested questions in the middle, and a message box with microphone, camera, and file upload icons" width="1500" height="738">
+          <figcaption>Sparxley's chat screen, with the voice, D2L mode, and file upload controls.</figcaption>
+        </figure>
+      </section>
+
+      <section id="details" aria-labelledby="details-heading">
+        <h2 id="details-heading">Project details</h2>
+        <dl>
+          <dt>My role</dt>
+          <dd>Solo developer</dd>
+          <dt>Timeline</dt>
+          <dd>January 2026 to present</dd>
+          <dt>Built with</dt>
+          <dd>Python, Flask, the OpenAI API, the D2L Brightspace API, Selenium, SpeechRecognition, PyPDF2, HTML, CSS, JavaScript</dd>
+        </dl>
+      </section>
+
+      <section id="how-it-works" aria-labelledby="how-heading">
+        <h2 id="how-heading">How it works</h2>
+        <ul>
+          <li>Students create an account and connect their MSU D2L login.</li>
+          <li>Sparxley reads their courses, assignments, grades, and announcements through D2L's API, or by logging in to D2L in an automated browser with Selenium.</li>
+          <li>Students type or speak a question. Voice input uses speech recognition.</li>
+          <li>Students can upload PDFs, like a syllabus, and ask questions about them.</li>
+          <li>Answers are generated with the OpenAI API.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p><small>&copy; <time datetime="2026">2026</time> Viram Shah.</small></p>
+      <p><small><a href="../credits.html">Photo credits</a></small></p>
+      <p><a href="#home">Back to top</a></p>
+    </footer>
+  </body>
+</html>

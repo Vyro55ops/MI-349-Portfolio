@@ -313,7 +313,6 @@ main {
   max-width: var(--content-width);
   margin: 0 auto;
   padding: 0 1rem;
-  counter-reset: stage;
 }
 
 main > section {
@@ -329,24 +328,11 @@ main > section {
     12px 12px 0 0 var(--color-shadow);
 }
 
-/* Section headings are numbered like game stages */
 h2 {
   margin: 0 0 1.75rem;
   font-size: 1.05rem;
   color: var(--color-coin);
   text-shadow: 4px 4px 0 var(--color-text-shadow);
-}
-
-h2::before {
-  counter-increment: stage;
-  content: "STAGE " counter(stage, decimal-leading-zero);
-  content: "STAGE " counter(stage, decimal-leading-zero) / "";
-  display: block;
-  margin-bottom: 0.75rem;
-  font-size: 0.75rem;
-  color: var(--color-pink);
-  text-shadow: none;
-  letter-spacing: 0.1em;
 }
 
 h3 {
@@ -426,10 +412,6 @@ footer a:focus-visible {
   color: var(--color-on-dark);
 }
 
-#intro figcaption::before {
-  color: var(--color-on-dark-link);
-}
-
 /* ---------- Images: framed screenshots ---------- */
 figure {
   margin: 2rem 0;
@@ -460,14 +442,9 @@ main > section > figure img:hover {
 
 figcaption {
   margin-top: 1rem;
+  font-style: italic;
   color: var(--color-muted);
   text-align: center;
-}
-
-figcaption::before {
-  content: "> ";
-  content: "> " / "";
-  color: var(--color-lime);
 }
 
 /* ---------- Quote: an NPC speech bubble ---------- */
@@ -480,20 +457,6 @@ blockquote {
   border-radius: var(--radius);
   font-size: 1.6rem;
   color: var(--color-text);
-}
-
-blockquote::before {
-  content: "QUOTE";
-  content: "QUOTE" / "";
-  position: absolute;
-  top: -0.8rem;
-  left: 1rem;
-  padding: 0.2rem 0.5rem;
-  background-color: var(--color-cyan);
-  color: var(--color-bg);
-  border-radius: var(--radius-small);
-  font-family: var(--font-pixel);
-  font-size: 0.75rem;
 }
 
 blockquote p {
@@ -515,16 +478,6 @@ dt {
   font-size: 0.75rem;
   color: var(--color-lime);
   text-transform: uppercase;
-}
-
-dt::before {
-  content: "\2605";
-  content: "\2605" / "";
-  margin-right: 0.5rem;
-  font-family: var(--font-body);
-  font-size: 1.2rem;
-  line-height: 0;
-  color: var(--color-coin);
 }
 
 dt:first-child {
@@ -704,12 +657,12 @@ article li::before {
     grid-column: 2;
   }
 
-  /* Sparxley and The FRIDGE: each card takes five rows of the parent grid and
+  /* Sparxley and The FRIDGE: each card takes six rows of the parent grid and
      uses subgrid, so title, meta, photo and text line up across the pair */
   #project-sparxley,
   #project-fridge {
     display: grid;
-    grid-row: span 5;
+    grid-row: span 6;
     grid-template-rows: subgrid;
     row-gap: 0;
     align-content: start;
@@ -1134,14 +1087,14 @@ footer p {
 }
 
 @media (min-width: 56rem) {
-  /* Case study hero: link and title across the top, photo beside the text */
-  #intro.case-hero > .breadcrumb,
-  #intro.case-hero > h1 {
-    grid-column: 1 / -1;
+  /* Case study hero: one column, so the screenshot sits under the summary */
+  #intro.case-hero {
+    display: block;
   }
 
   #intro.case-hero > figure {
-    grid-row: 3 / span 2;
+    max-width: 44rem;
+    margin: 1.5rem auto 0;
   }
 
   /* Steps sit in a 2 by 2 grid; the numbers keep the order clear */
@@ -1183,18 +1136,6 @@ footer p {
   font-size: 0.7rem;
   font-weight: 400;
   color: var(--color-coin);
-}
-
-/* Unfinished template content: impossible to miss, so it never ships */
-.todo {
-  padding: 0.75rem 1rem;
-  border: 3px dashed var(--color-pink);
-  color: var(--color-pink);
-}
-
-ul.todo {
-  padding-left: 2rem;
-  list-style: square;
 }
 
 /* Respect people who turn off motion */

@@ -1,6 +1,6 @@
 # Portfolio content
 
-Plain-text copy of every section on the home page (`index.html`), kept in sync with the site.
+Plain-text copy of every section on the home page (`index.html`), kept in sync with the site. Each project's full case study is in `projects/`.
 
 ## Header
 
@@ -18,15 +18,15 @@ Plain-text copy of every section on the home page (`index.html`), kept in sync w
 
 ## Introduction
 
-Hi, I'm Viram. I've spent years fixing technology. Now I'm building it.
+Hi, I'm Viram. I work in IT support and build web apps.
 
-I'm an Information Science student at MSU with a background in IT support. I've reset passwords, imaged machines, and cleared a lot of paper jams. Along the way I learned what makes technology frustrating for the people who have to use it.
+I'm an Information Science student at MSU with a background in IT support. I've reset passwords, imaged machines, and cleared a lot of paper jams.
 
-Now I build web apps. Below are three of them, and the jobs that got me here.
+Below are three web apps I've built, and the jobs that got me here.
 
 [See what I'm building](#projects) or [get in touch](#contact).
 
-Image: `images/intro-laptop-code.jpg`, caption: "Code open in a text editor."
+Image: `images/viram-portrait.jpg`
 
 ## About me
 
@@ -90,7 +90,7 @@ Client work and personal projects. SCOUT is for recruiters, Sparxley is for MSU 
 
 ### SCOUT: AI Resume Screening
 
-Developer · Client project · Live in early access
+Solo developer · Client project · Live in early access
 
 Image: `images/scout-homepage.jpg`, caption: "The SCOUT homepage, now in early access."
 
@@ -98,25 +98,31 @@ I built SCOUT to help recruiters get through resumes faster. Going through resum
 
 A recruiter uploads a job description and up to 200 resumes. SCOUT figures out what the job requires, checks every resume against it, and ranks the candidates by how well they match, all in under a minute. Every score comes with a short explanation, so the recruiter can see the reasoning behind it. The recruiter still makes the final call.
 
+Case study: `projects/scout.html`
+
 ### Sparxley AI Assistant
 
-Developer · In progress
+Solo developer · In progress
 
-Image: `images/sparxley-student-notebook.jpg`, caption: "Keeping track of a week of coursework."
+Image: `images/sparxley-chat.jpg`, caption: "Sparxley's chat screen."
 
 Sparxley is an AI assistant that pulls information from MSU's learning management system, D2L, and gives students one view of their tasks and assignments for the week.
 
-Each course in D2L keeps its own due dates, announcements, and assignments, so getting a full picture of the week means checking every class one by one. Sparxley collects all of that into a single view.
+Without it, each course in D2L keeps its own due dates, announcements, and assignments, so seeing the whole week means checking every class one by one.
+
+Case study: `projects/sparxley.html`
 
 ### The FRIDGE: Stock Research App
 
 Developer · Deployed on Azure
 
-Image: `images/fridge-landing.jpg`, caption: "The FRIDGE landing page."
+Image: `images/fridge-stock-card.jpg`, caption: "A sample stock card from The FRIDGE."
 
 The FRIDGE is a stock research web app. Search a ticker and it shows the live price, a 30-day chart, and a letter grade from A to F.
 
 The Freezer is a practice portfolio. You pick an amount, it buys in at that day's opening price, and you track the gain or loss over time. Accounts are stored in MongoDB, and each push to main deploys to Azure through GitHub Actions.
+
+Case study: `projects/fridge.html`
 
 ## Contact
 
