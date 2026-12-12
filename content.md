@@ -18,7 +18,7 @@ Plain-text copy of every section on the home page (`index.html`), kept in sync w
 
 ## Introduction
 
-Hi, I'm Viram. I work in IT support and build web apps.
+Hi, I'm Viram. I've spent years fixing technology. Now I'm building it.
 
 I'm an Information Science student at MSU with a background in IT support. I've reset passwords, imaged machines, and cleared a lot of paper jams.
 

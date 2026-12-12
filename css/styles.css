@@ -397,9 +397,16 @@ footer a:focus-visible {
   visibility: hidden;
 }
 
+/* Leave room for the typing cursor too, so a nearly full last line
+   can't wrap onto an extra line and run into the paragraph below */
+#intro h1[data-typing] > span:first-child::after {
+  content: "_";
+}
+
 #intro h1[data-typing] > span:nth-child(2) {
   position: absolute;
   top: 0;
+  right: 0;
   left: 0;
 }
 
@@ -567,6 +574,21 @@ article li::before {
   margin: 1.25rem 0;
 }
 
+/* Project details: each label sits above its value, so long names like
+   "SpeechRecognition" never run out of a narrow card */
+#projects article dl {
+  display: block;
+}
+
+#projects article dd {
+  margin-bottom: 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+#projects article dd:last-child {
+  margin-bottom: 0;
+}
+
 /* "How it works" label inside each project case study */
 #projects article h4 {
   margin: 1.5rem 0 0.5rem;
@@ -583,8 +605,9 @@ article li::before {
    Tool: Claude Code (model: Claude Opus 5.5), run in VS Code.
    Scope: this file only. The AI was told not to edit index.html.
    Output: the rules from here down to the "END AI-AUTHORED SECTION"
-   comment started from the AI's answer. I later removed its two-column
-   56rem and 90rem layouts so each project card is a full-width case study.
+   comment started from the AI's answer. I later changed the 56rem and 90rem
+   selectors to fit the case study cards (summary, screenshot, details list,
+   and "How it works" list) and the six-row subgrid.
 
    PROMPT:
    "Edit only css/styles.css. Do not change index.html or any other file.
@@ -633,6 +656,66 @@ article li::before {
 @media (min-width: 40rem) {
   #projects {
     gap: 2rem;
+  }
+}
+
+/* 56rem: two columns, with SCOUT featured across the top */
+@media (min-width: 56rem) {
+  #projects {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* SCOUT spans both columns and lays out its own content in a grid */
+  #project-scout {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    column-gap: 1.75rem;
+    align-items: start;
+  }
+
+  /* Title runs across the top of the card */
+  #project-scout > h3 {
+    grid-column: 1 / -1;
+  }
+
+  /* Screenshot on the left, beside the summary and details */
+  #project-scout > figure {
+    grid-column: 1;
+    grid-row: 2 / span 2;
+    margin: 0;
+  }
+
+  /* Summary and details on the right */
+  #project-scout > p,
+  #project-scout > dl {
+    grid-column: 2;
+  }
+
+  /* "How it works" runs across the bottom */
+  #project-scout > h4,
+  #project-scout > ul {
+    grid-column: 1 / -1;
+  }
+
+  /* Sparxley and The FRIDGE: each card takes six rows of the parent grid and
+     uses subgrid, so title, summary, screenshot, details and lists line up
+     across the pair */
+  #project-sparxley,
+  #project-fridge {
+    display: grid;
+    grid-row: span 6;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+    align-content: start;
+  }
+}
+
+/* 90rem: the SCOUT screenshot gets a bigger share of the row */
+@media (min-width: 90rem) {
+  #project-scout {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    column-gap: 2.25rem;
   }
 }
 
