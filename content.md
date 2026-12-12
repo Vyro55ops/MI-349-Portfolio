@@ -98,7 +98,7 @@ My role
 :   Solo developer, client project
 
 Timeline
-:   May 2026 to present, live in early access
+:   May to August 2026, now live in early access
 
 Built with
 :   Python, HTML, CSS
@@ -120,7 +120,7 @@ My role
 :   Solo developer
 
 Timeline
-:   January 2026 to present
+:   January 2025 to present
 
 Built with
 :   Python, Flask, the OpenAI API, the D2L Brightspace API, Selenium, SpeechRecognition, PyPDF2, HTML, CSS, JavaScript
@@ -142,7 +142,7 @@ My role
 :   Developer
 
 Timeline
-:   2026 to present, 135 commits so far
+:   January to April 2026
 
 Built with
 :   Node.js, Express, MongoDB, express-session, bcrypt, WebSockets, HTML, CSS, JavaScript, Azure App Service, GitHub Actions
