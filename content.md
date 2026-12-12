@@ -22,7 +22,7 @@ Hi, I'm Viram. I've spent years fixing technology. Now I'm building it.
 
 I'm an Information Science student at MSU with a background in IT support. I've reset passwords, imaged machines, and cleared a lot of paper jams.
 
-Below are three web apps I've built, and the jobs that got me here.
+Below are three web apps I've built and the jobs that got me here.
 
 [See what I'm building](#projects) or [get in touch](#contact).
 
@@ -32,15 +32,15 @@ Image: `images/viram-portrait.jpg`
 
 I started working in IT in high school, through my district's internship program at a managed services company. My first real job in tech was answering help desk calls, setting up accounts, and building computers for new hires on a one-week deadline. Since then, I've been on the support side of technology, first with MSU's Digital Strategies & Services team and now with MSU IT, keeping classrooms and computer labs running.
 
-Support work shows you *where people get stuck*. Many of the tickets I handled came from software that didn't explain itself well. After receiving enough help desk tickets, I wanted to build software myself, designed so people can use it without calling for help.
+Support work shows you *where people get stuck*. Many of the issues I handled came from software that didn't explain itself well. After receiving enough help desk tickets, I wanted to build software myself, designed so people can use it without calling for help.
 
-That's why I chose Information Science: it covers how people find and use information, not only how the software is built.
+That's why I chose Information Science, which covers how people find and use information as well as how software is built.
 
 > Slow is steady, steady is smooth, and smooth is fast.
 
 — U.S. military saying
 
-This applies to both of my fields. In IT support, a rushed fix usually turns into a second ticket. Taking the time to follow every step when setting up a machine or an account is what kept the work moving. Building software works the same way: planning and testing feel slow at first, but they save far more time than they cost later on.
+This applies to both of my fields. In IT support, a rushed fix usually turns into a second ticket. Taking the time to follow every step when setting up a machine or an account is what kept the work moving. Building software works the same way: planning and testing feel slow at first, but they save far more time later than they cost up front.
 
 ### Quick facts
 
@@ -57,7 +57,7 @@ Image: `images/experience-help-desk.jpg`, caption: "At my help desk station duri
 
 East Lansing, MI · September 2024 to present
 
-I give in-person support to MSU classrooms and computer labs so that class can start on time.
+I give in-person support to MSU classrooms and computer labs so classes can start on time.
 
 - Run routine lab checks to keep every computer working.
 - Check classroom equipment such as tech carts and microphones before it's needed.
@@ -90,7 +90,7 @@ Client work and personal projects. SCOUT is for recruiters, Sparxley is for MSU 
 
 ### SCOUT: AI Resume Screening
 
-SCOUT is a resume screening tool for recruiters. Going through resumes manually takes a long time, since recruiters have to evaluate each candidate independently to see whether the candidate meets the job's basic requirements. With SCOUT, a recruiter can upload a job description and up to 200 resumes, and SCOUT ranks every candidate by how well they match, with a short reason for each score.
+SCOUT is a resume screening tool for recruiters. Going through resumes manually takes a long time, since recruiters have to evaluate each candidate independently to see whether they meet the job's basic requirements. With SCOUT, a recruiter can upload a job description and up to 200 resumes, and it ranks every candidate by how well they match, with a short reason for each score.
 
 Image: `images/scout-homepage.jpg`, caption: "The SCOUT homepage, now in early access."
 
@@ -149,7 +149,7 @@ Built with
 
 #### How it works
 
-- Search any ticker for its live price, volume, market cap, and P/E, plus a chart with 7, 14, and 30-day views.
+- Search any ticker for its live price, volume, market cap, and P/E, plus a chart with 7-, 14-, and 30-day views.
 - Each stock gets an A to F grade based on its P/E, momentum, volatility, and market cap.
 - Midnight Run picks a random stock and shows its full analysis.
 - In The Freezer, you pick an amount, buy in at that day's opening price, and track the gain or loss over time.
