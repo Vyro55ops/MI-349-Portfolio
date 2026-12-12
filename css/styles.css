@@ -601,7 +601,7 @@ article li::before {
   margin-bottom: 0;
 }
 
-/* "How it works" and "What I learned" labels inside each project case study */
+/* "How it works" and "Challenges" labels inside each project case study */
 #projects article h4 {
   margin: 1.5rem 0 0.5rem;
   font-family: var(--font-pixel);
@@ -619,7 +619,7 @@ article li::before {
    Output: the rules from here down to the "END AI-AUTHORED SECTION"
    comment started from the AI's answer. I later changed the 56rem and 90rem
    selectors to fit the case study cards (summary, screenshot, details list,
-   "How it works" and "What I learned" lists) and the eight-row subgrid.
+   "How it works" and "Challenges" lists) and the eight-row subgrid.
 
    PROMPT:
    "Edit only css/styles.css. Do not change index.html or any other file.

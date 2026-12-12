@@ -110,11 +110,11 @@ Built with
 - Candidates come back ranked in under a minute, each score with a short explanation.
 - The recruiter reads the reasoning and still decides who moves forward.
 
-#### What I learned
+#### Challenges
 
 - The hardest part was getting the AI to apply its criteria consistently. It kept fixating on certain parts of a resume, so I had to keep fine-tuning it.
 - The client asked me to change the look of the website, so I updated the design to match what they wanted.
-- With my next client, I hope to work with them for a longer period so I can really fine-tune the product.
+- The project only ran from May to August, so I had limited time to fine-tune it. With my next client, I hope to work with them for longer.
 
 ### Sparxley: AI Assistant for MSU Students
 
@@ -138,7 +138,7 @@ Built with
 - Students type or speak a question. Voice input uses speech recognition.
 - Students can upload PDFs, like a syllabus, and ask questions about them.
 
-#### What I learned
+#### Challenges
 
 - I couldn't get an API key for D2L, so I used Selenium to log in to D2L as a proof of concept.
 - The first time I ran it, the parser wouldn't parse the pages and got stuck on a waiting status.
@@ -168,9 +168,8 @@ Built with
 
 Image: `images/fridge-architecture.svg`, caption: "How The FRIDGE's pieces connect. Select the diagram to see it full size."
 
-#### What I learned
+#### Challenges
 
-- Each stock's A to F grade is based on how the stock is performing.
 - The hardest part was finding a free API for live stock data.
 
 ## Contact
