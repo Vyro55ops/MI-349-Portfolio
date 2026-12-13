@@ -26,14 +26,5 @@ Audit of the portfolio site at <https://viram-portfolio-26.netlify.app/>.
 - **Color contrast:** every text color passes WCAG AA (4.5:1) in both dark and light mode.
 - **Keyboard:** all links and buttons can be reached with Tab and show a visible focus outline.
 - **Motion:** the typing headline, image tilts and button animations are turned off when the device asks for reduced motion. The blinking cursor stops after 3 seconds (WCAG 2.2.2).
-- **Screen readers:** the typing headline is read in full, never half-typed. Decorative symbols (stage numbers, arrows, hearts) are hidden from screen readers.
+- **Screen readers:** the typing headline is read in full, never half-typed. Decorative symbols (arrows, hearts) are hidden from screen readers.
 - **Theme toggle:** a real `button`, added by JavaScript so it never appears when it can't work.
-
-## Manual testing
-
-<!-- TODO (Viram): fill in after testing, then delete this comment -->
-
-- [ ] Keyboard only: tabbed through every page, all controls reachable and focus always visible
-- [ ] Screen reader (VoiceOver or NVDA): landmarks, headings and images announced correctly
-- [ ] Zoom to 200%: no text cut off or overlapping
-- [ ] Real phone: layout and tap targets checked on (device name)

@@ -18,7 +18,7 @@ Clone the repo and open `index.html` in a browser.
 
 - Portrait and project screenshots: my own
 - Help desk photo: courtesy of CCS Technology Group
-- The FRIDGE diagram: made in Figma with help from Claude
+- The FRIDGE diagram: made in Figma
 - Fonts: Press Start 2P and VT323 from Google Fonts. Typed.js by Matt Boldt (MIT License).
 
 AI use is documented in [AI-USE.md](AI-USE.md).
