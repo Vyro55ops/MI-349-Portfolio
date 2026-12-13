@@ -1079,6 +1079,52 @@ footer p {
   }
 }
 
+/* ---------- Full-size image viewer (built by js/lightbox.js) ---------- */
+.lightbox {
+  width: min(92vw, 70rem);
+  max-height: 92vh;
+  padding: 1rem;
+  background-color: var(--color-panel-dark);
+  border: var(--px) solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--drop);
+  overflow: auto;
+}
+
+.lightbox::backdrop {
+  background-color: rgb(0 0 0 / 0.8);
+}
+
+.lightbox img {
+  width: 100%;
+  margin-top: 1rem;
+}
+
+/* Matches the theme toggle */
+.lightbox-close {
+  display: block;
+  margin-left: auto;
+  padding: calc(0.7rem - 3px) 0.9rem;
+  background-color: var(--color-panel);
+  color: var(--color-text);
+  border: 3px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--drop);
+  font-family: var(--font-pixel);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.lightbox-close:hover {
+  color: var(--color-coin);
+}
+
+.lightbox-close:focus-visible {
+  outline: var(--px) dashed var(--color-coin);
+  outline-offset: var(--px);
+}
+
 /* Respect people who turn off motion */
 @media (prefers-reduced-motion: reduce) {
   html {

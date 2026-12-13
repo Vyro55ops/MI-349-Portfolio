@@ -217,7 +217,7 @@
                 <li>In The Freezer, you pick an amount, buy in at that day's opening price, and track the gain or loss over time.</li>
               </ul>
               <figure>
-                <a href="images/fridge-architecture.png"><img src="images/fridge-architecture.png" alt="Diagram of how The FRIDGE is built: the browser talks to a Node.js and Express server on Azure App Service over HTTP and a WebSocket for live prices. The server gets prices and price history from a free stock data API and stores accounts, with bcrypt-hashed passwords, in MongoDB. Pushing to GitHub runs GitHub Actions, which deploys the server to Azure." width="1058" height="658" loading="lazy"></a>
+                <a href="images/fridge-architecture.png" data-lightbox><img src="images/fridge-architecture.png" alt="Diagram of how The FRIDGE is built: the browser talks to a Node.js and Express server on Azure App Service over HTTP and a WebSocket for live prices. The server gets prices and price history from a free stock data API and stores accounts, with bcrypt-hashed passwords, in MongoDB. Pushing to GitHub runs GitHub Actions, which deploys the server to Azure." width="1058" height="658" loading="lazy"></a>
                 <figcaption>How The FRIDGE's pieces connect, designed in Figma. Select the diagram to see it full size.</figcaption>
               </figure>
             </div>
@@ -249,5 +249,6 @@
     <!-- Typed.js from the cdnjs CDN, then the settings for this site -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js" integrity="sha384-cMrTlShXEGSdSFA359p+3aVUxK/R+0TAfbRZMcTlAn8yqzxEDj05QsS65nTFMMj4" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
     <script src="js/typing.js" defer></script>
+    <script src="js/lightbox.js" defer></script>
   </body>
 </html>
