@@ -16,12 +16,9 @@ Clone the repo and open `index.html` in a browser.
 
 ## Credits
 
-| Image | Source |
-|---|---|
-| Portrait (Home) | My own photo |
-| Help desk workstation (Experience) | Photo courtesy of CCS Technology Group |
-| SCOUT, Sparxley, and The FRIDGE screenshots (Projects) | My own screenshots |
-
-Fonts: [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P) by CodeMan38 and [VT323](https://fonts.google.com/specimen/VT323) by Peter Hull, SIL Open Font License. [Typed.js](https://github.com/mattboldt/typed.js) by Matt Boldt, MIT License.
+- Portrait and project screenshots: my own
+- Help desk photo: courtesy of CCS Technology Group
+- The FRIDGE diagram: made in Figma with help from Claude
+- Fonts: Press Start 2P and VT323 from Google Fonts. Typed.js by Matt Boldt (MIT License).
 
 AI use is documented in [AI-USE.md](AI-USE.md).

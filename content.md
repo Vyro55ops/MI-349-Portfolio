@@ -166,7 +166,7 @@ Built with
 - Midnight Run picks a random stock and shows its full analysis.
 - In The Freezer, you pick an amount, buy in at that day's opening price, and track the gain or loss over time.
 
-Image: `images/fridge-architecture.svg`, caption: "How The FRIDGE's pieces connect. Select the diagram to see it full size."
+Image: `images/fridge-architecture.png`, caption: "How The FRIDGE's pieces connect, designed in Figma. Select the diagram to see it full size."
 
 #### Challenges
 
